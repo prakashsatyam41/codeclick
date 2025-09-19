@@ -2,7 +2,7 @@
   "name": "CodeClick",
   "displayName": "CodeClick",
   "description": "One-click code assistant to scan, change, and test your code",
-  "version": "1.0.0",
+  "version": "1.0.2",
   "publisher": "SatyamPrakash",
   "engines": {
     "vscode": "^1.103.0"
@@ -12,7 +12,7 @@
   ],
   "icon": "icon.png",
   "categories": [
-    "Development Tools",
+    "AI",
     "Other"
   ],
   "activationEvents": [],

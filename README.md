@@ -1,97 +1,162 @@
-# CodeClick VS Code Extension
+# CodeClick
 
-**CodeClick** is your intelligent developer assistant for Visual Studio Code, designed to streamline code analysis, refactoring, and test automation. With simple, high-level commands, CodeClick helps you understand your codebase, implement changes, and ensure robust test coverage—without leaving your editor.
-
----
-
-## 🚀 Features
-
-- **codescan**  
-  Deeply analyzes your repository, detects architecture, endpoints, dependencies, and provides concise, actionable summaries and diagrams.
-
-- **codechange**  
-  Guides you through bug fixes, enhancements, and new features using a phased, approval-driven workflow. Clarifies requirements, plans changes, implements, verifies, builds, and summarizes—all interactively.
-
-- **codetest**  
-  Automates unit test generation. Lets you target specific methods, classes, or cases, or improves overall code coverage (up to 80%). Organizes tests by class/method, runs and reports results, and iterates until your coverage goal is met.
+**CodeClick** is your intelligent developer assistant that integrates seamlessly with GitHub Copilot Chat. Transform your team's custom prompts into instant, reusable commands—no more copy-pasting! With CodeClick, your carefully crafted prompts for code analysis, changes, and testing become as simple as typing `@codeclick /scan`.
 
 ---
 
-## 🛠️ Commands & Usage
+## 🚀 Key Features
 
-### 1. `codescan`
-
-- **Purpose:** Analyze and summarize your codebase.
-- **Usage:**  
-  Open the command palette (`Ctrl+Shift+P`) and type `codescan`.
-- **Output:**
-  - High-level overview
-  - Architecture diagrams (like Mermaid)
-  - Major modules, endpoints, dependencies
+- **🔍 Deep Repository Analysis** - Progressive clarification workflow for comprehensive codebase understanding
+- **🔧 Phased Code Changes** - Structured, approval-driven development workflow
+- **🧪 Smart Test Generation** - Automated unit test creation with organized file structure
+- **⚡ Instant Prompt Execution** - Your custom prompts execute automatically via Copilot Chat
+- **🎯 No Copy-Paste Required** - Team prompts become reusable chat commands
 
 ---
 
-### 2. `codechange`
+## 🛠️ Usage
 
-- **Purpose:** Make code changes the right way.
-- **Usage:**  
-  Open the command palette and type `codechange`.
-- **Workflow:**
-  1. **Requirement Gathering:** Agent asks what you want to change (bug, enhancement, new feature) and for details.
-  2. **Phase 0:** Analyzes your requirement, creates a plan, and waits for your approval.
-  3. **Phase 1:** Implements code changes.
-  4. **Phase 2:** Verifies the change.
-  5. **Phase 3:** Builds the project.
-  6. **Phase 4:** Summarizes what was done and prompts you to review/run.
-  7. **Approval Required:** At each phase, you approve before proceeding.
+### GitHub Copilot Chat Integration
 
----
+CodeClick works through GitHub Copilot Chat using the `@codeclick` participant:
 
-### 3. `codetest`
+#### 1. **Repository Analysis**
 
-- **Purpose:** Automate and organize unit testing.
-- **Usage:**  
-  Open the command palette and type `codetest`.
-- **Workflow:**
-  1. Agent asks if you want to:
-     - Test a specific method/class
-     - Cover a specific case
-     - Achieve 80%+ code coverage overall
-  2. **Test Organization:**
-     - Creates a folder for each class and a file for each method.
-     - Adds all test cases for a method in its file.
-  3. **Build & Run:** Runs tests, checks coverage, and iterates until your goal is met.
-  4. **Reports:** Summarizes coverage, successes, and failures.
+```
+@codeclick /scan
+```
 
----
+- Starts progressive clarification process
+- Asks targeted questions about your analysis needs
+- Generates architecture diagrams and comprehensive documentation
+- Covers APIs, dependencies, workflows, and more
 
-## 📂 Test File Organization
+#### 2. **Code Changes**
 
-- `/tests/ClassName/` — Folder for each class
-  - `test_methodName.spec.[js|ts|py|...]` — File for each method, with all its test cases
+```
+@codeclick /change
+```
 
----
+- Guides through structured change workflow
+- **Phase 0:** Requirement gathering and planning
+- **Phase 1:** Code implementation
+- **Phase 2:** Verification and testing
+- **Phase 3:** Build and validation
+- **Phase 4:** Summary and next steps
 
-## 🧑‍💻 Example Usage
+#### 3. **Test Generation**
 
-- `codescan`  
-  _"Summarize my project structure, dependencies, and endpoints."_
+```
+@codeclick /test
+```
 
-- `codechange`  
-  _"Guide me through fixing a bug or implementing a new feature. Plan, code, verify, and build interactively."_
+- Automated unit test creation
+- Organized by class/method structure
+- Targets specific methods, scenarios, or coverage goals
+- Builds and runs tests with coverage reporting
 
-- `codetest`  
-  _"Write unit tests for `calculateTotal` in `OrderService`, or help reach 80% overall test coverage."_
+#### 4. **Help**
+
+```
+@codeclick
+```
+
+- Shows available commands and usage examples
 
 ---
 
-## 🙌 Why CodeClick?
+## 📋 Prerequisites
 
-- **Conversational:** Asks only what it needs, one question at a time.
-- **Safe:** Never hallucinates or assumes—uses only facts and your input.
-- **Phased & Interactive:** You approve every step.
-- **Organized:** Keeps tests and changes clear and maintainable.
-- **Fast:** Automates repetitive tasks so you can focus on logic and design.
+- **VS Code** with **GitHub Copilot Chat** extension installed
+- Active GitHub Copilot subscription
+
+---
+
+## 🎯 Why CodeClick?
+
+### Before CodeClick:
+
+- Developers manually copy-paste team prompts into Copilot Chat
+- Inconsistent prompt usage across team
+- Time wasted on repetitive prompt management
+
+### After CodeClick:
+
+- **One command:** `@codeclick /scan` instantly applies your full prompt
+- **Team consistency:** Everyone uses the same proven prompts
+- **Zero friction:** No copy-pasting, just type and go
+- **Professional workflows:** Structured, repeatable processes
+
+---
+
+## � Installation
+
+1. Install from VS Code Marketplace: [CodeClick Extension](https://marketplace.visualstudio.com/items?itemName=SatyamPrakash.codeclick)
+2. Ensure GitHub Copilot Chat is installed and active
+3. Open Copilot Chat (`Ctrl+Shift+I`)
+4. Start using: `@codeclick /scan`
+
+---
+
+## 📂 How It Works
+
+CodeClick loads your team's custom prompts and sends them directly to Copilot's language model:
+
+1. **You type:** `@codeclick /scan`
+2. **Extension loads:** Your detailed scan prompt (behind the scenes)
+3. **Copilot receives:** Full prompt instructions automatically
+4. **You see:** Copilot following your prompt workflow immediately
+
+No prompt content is shown to users—just the results of executing your carefully crafted instructions.
+
+---
+
+## 🧑‍💻 Example Workflows
+
+### Repository Analysis
+
+```
+@codeclick /scan
+```
+
+**Copilot Response:** _"Would you like a high-level overview or a detailed deep dive into this repository?"_
+
+### Code Changes
+
+```
+@codeclick /change Fix the login authentication bug
+```
+
+**Copilot Response:** _"I'll help you fix the login authentication bug. Let me start by analyzing your requirement and creating a plan..."_
+
+### Test Generation
+
+```
+@codeclick /test Focus on the UserService class
+```
+
+**Copilot Response:** _"I'll help you write unit tests for the UserService class. Let me organize the test structure..."_
+
+---
+
+## 🎨 Customization
+
+CodeClick uses markdown prompt files that can be customized for your team's specific needs:
+
+- `src/prompts/scan.md` - Repository analysis workflow
+- `src/prompts/change.md` - Code change methodology
+- `src/prompts/test.md` - Test generation approach
+
+---
+
+## � Fior Extension Developers
+
+Want to create your own prompt-based Copilot Chat participant? CodeClick demonstrates:
+
+- Chat participant registration
+- Language model integration
+- Prompt file management
+- Build configuration for non-JS assets
 
 ---
 
@@ -101,7 +166,14 @@ MIT
 
 ---
 
-## 💬 Feedback & Contributions
+## 💬 Support & Contributions
 
-Have suggestions or want to contribute?  
-Open an issue or pull request at [github.com/cubeclick/codeclick](https://github.com/cubeclick/codeclick)!
+- **Issues:** [GitHub Issues](https://github.com/prakashsatyam41/codeclick/issues)
+- **Repository:** [GitHub Repository](https://github.com/prakashsatyam41/codeclick)
+- **Marketplace:** [VS Code Marketplace](https://marketplace.visualstudio.com/manage/publishers/satyamprakash/extensions/codeclick)
+
+---
+
+## 🏷️ Keywords
+
+`copilot` `chat` `ai` `prompts` `automation` `code-analysis` `testing` `refactoring` `development-workflow`
