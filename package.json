@@ -25,11 +25,15 @@
       },
       {
         "command": "codeclick.codechange",
-        "title": "CodeClick: Do the Change"
+        "title": "CodeClick: Make Changes"
       },
       {
         "command": "codeclick.codetest",
-        "title": "CodeClick: Improve Test Quality"
+        "title": "CodeClick: Improve Tests"
+      },
+      {
+        "command": "codeclick.clear",
+        "title": "CodeClick: Clear Active Context"
       }
     ],
     "chatParticipants": [
